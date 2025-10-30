@@ -1,0 +1,49 @@
+# Build artifacts
+/target/
+*.class
+*.jar
+*.war
+*.ear
+
+# Maven
+.mvn/wrapper/maven-wrapper.jar
+.mvn/wrapper/maven-wrapper.properties
+.mvn/wrapper/
+.settings/
+
+# Logs
+/logs/
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDEs
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Backup/temp
+*.swp
+*.swo
+*~
+/tmp/
+
+# Coverage/analysis
+/coverage/
+/.sonar/
+/.scannerwork/
+
+# Local environment
+.env
+.env.*
+
+# Postman/local tools
+/newman/
+
+# Misc
+*.out

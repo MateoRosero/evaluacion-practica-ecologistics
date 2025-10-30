@@ -1,0 +1,34 @@
+{
+  "info": { 
+    "name": "EcoLogistics", 
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json" 
+  },
+  "item": [
+    { 
+      "name": "GET /envios", 
+      "request": { 
+        "method": "GET", 
+        "url": "http://localhost:8082/envios" 
+      } 
+    },
+    { 
+      "name": "GET /envios/{id}", 
+      "request": { 
+        "method": "GET", 
+        "url": "http://localhost:8082/envios/001" 
+      } 
+    },
+    { 
+      "name": "POST /envios", 
+      "request": {
+        "method": "POST",
+        "header": [{ "key": "Content-Type", "value": "application/json" }],
+        "body": { 
+          "mode": "raw", 
+          "raw": "{\"id\":\"004\",\"cliente\":\"Ana Torres\",\"direccion\":\"Av. Central #100\",\"estado\":\"Pendiente\"}" 
+        },
+        "url": "http://localhost:8082/envios"
+      } 
+    }
+  ]
+}

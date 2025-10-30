@@ -1,0 +1,70 @@
+openapi: 3.0.3
+info: 
+  title: EcoLogistics API
+  version: "1.0.0"
+servers: 
+  - url: http://localhost:8081
+paths:
+  /envios:
+    get:
+      summary: Lista todos los envíos
+      responses:
+        "200": 
+          description: OK
+          content: 
+            application/json: 
+              schema: 
+                type: array
+                items: 
+                  $ref: "#/components/schemas/Envio"
+    post:
+      summary: Crea un envío
+      requestBody:
+        required: true
+        content: 
+          application/json: 
+            schema: 
+              $ref: "#/components/schemas/Envio"
+      responses:
+        "201": 
+          description: Creado
+          content: 
+            application/json: 
+              schema: 
+                $ref: "#/components/schemas/Envio"
+  /envios/{id}:
+    get:
+      summary: Obtiene un envío por id
+      parameters: 
+        - name: id
+          in: path
+          required: true
+          schema: 
+            type: string
+      responses:
+        "200": 
+          description: OK
+          content: 
+            application/json: 
+              schema: 
+                $ref: "#/components/schemas/Envio"
+        "404": 
+          description: No encontrado
+components:
+  schemas:
+    Envio:
+      type: object
+      required: 
+        - id
+        - cliente
+        - direccion
+        - estado
+      properties:
+        id: 
+          type: string
+        cliente: 
+          type: string
+        direccion: 
+          type: string
+        estado: 
+          type: string
